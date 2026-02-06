@@ -36,8 +36,8 @@ I enjoy turning ideas into code and creating solutions that make a difference.
 ---
 
 ## 📫 How to reach me
-- ✉️ Email: ammarboube2000@example.com
-- 🌐 Portfolio: [yourwebsite.com](https://yourwebsite.com)
+- ✉️ Email: ammarboube2000@gmail.com
+- 🌐 Portfolio: [yourwebsite.com]()
 
 ---
 
